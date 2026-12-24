@@ -26,7 +26,7 @@ Instead of manually entering invoice details, users can simply upload an invoice
 ---
 
 
-## Project Screenshots
+## 📸 Project Screenshots
 
 ### 1. Application Interface
 ![Application Interface](screenshots/dashboard.png)
@@ -39,7 +39,6 @@ Instead of manually entering invoice details, users can simply upload an invoice
 
 ### 4. Uploaded Invoice
 ![Uploaded Invoice](screenshots/upload-invoice.png)
-
 
 # 🛠 Technology Stack
 
