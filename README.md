@@ -83,15 +83,14 @@ AI-Invoice-System/
 ├── models.py
 ├── ocr_service.py
 ├── requirements.txt
-├── README.md
 │
+├── screenshots/
 ├── static/
-│
 ├── templates/
-│
 ├── instance/
 │
-└── venv/
+└── README.md
+
 ```
 
 ---
